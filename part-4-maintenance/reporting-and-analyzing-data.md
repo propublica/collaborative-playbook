@@ -48,3 +48,8 @@ If you're importing or adding data from other sources in addition to crowdsourci
 
 If a partner conducts its own analysis, it's a good idea to make sure it runs it by the other partners or with the group coordinator before publishing.
 
+### Share the same snapshot with every partner
+
+If a public API can update in place, give partners one dated copy of the input used for the reporting recipe. Record the dataset identifier, filters, retrieval time and time zone, and a checksum of the saved file. If you replace it, keep the earlier copy and give partners a short note on what changed. Use a shared location with appropriate access controls, and only redistribute records you have permission to share.
+
+In a [replay of two NYC 311 street-sign snapshots](https://spreadsheettoapp.ai/case-studies/nyc-311-street-sign-report#november-source-snapshots), the same query returned 1,526 records in the first capture and 1,445 in the later capture. The later CSV and JSON agreed. The replay uses surrogate keys so readers can compare the record sets and see why partners need the same snapshot even when their queries match.
